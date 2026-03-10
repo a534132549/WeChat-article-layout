@@ -1,0 +1,5 @@
+{
+  "name": "微信公众号排版助手",
+  "description": "一键将 Markdown 文本转换为微信公众号支持的精美排版，支持多种主题风格，提升文章阅读体验。",
+  "requestFramePermissions": []
+}
